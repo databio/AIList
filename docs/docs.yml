@@ -1,0 +1,9 @@
+site_name: AIList
+nav:
+  - Getting started:
+    - Introduction: index.md
+    - Installation and Hello World!: introduction.md
+    - Benchmarks: benchmarks.md
+  - Reference:
+    - Usage: usage.md
+    - Support: support.md
